@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Luca Caputi – angehender Applikationsentwickler aus Wettingen, Schweiz. Web, Android und iOS.">
+<meta name="description" content="Luca Caputi – Applikationsentwickler in Ausbildung aus Wettingen, Schweiz. Windows, Web, Android und iOS.">
 <meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a0b0f" media="(prefers-color-scheme: dark)">
 <title>Luca Caputi – Applikationsentwickler</title>
@@ -224,6 +224,16 @@ html[data-theme="dark"] .project:hover{box-shadow:0 18px 44px rgba(0,0,0,.5)}
 .link{display:inline-flex;align-items:center;gap:7px;color:var(--accent);text-decoration:none;font-size:14px;font-weight:500;transition:gap .25s}
 .link:hover{gap:13px}
 
+/* ---------- Werdegang ---------- */
+.career h3{font-size:20px;font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
+.job{padding:20px 0;border-top:1px solid var(--hairline)}
+.job:last-child{padding-bottom:0}
+.job-when{font-size:13px;color:var(--accent)}
+.job h4{font-size:16.5px;font-weight:500;line-height:1.4;margin-top:2px}
+.job-where{font-size:14px;color:var(--text-dim)}
+.job ul{margin:10px 0 0 18px;color:var(--text-dim);font-size:14.5px}
+.job li+li{margin-top:5px}
+
 /* ---------- SnapDock ---------- */
 #snapdock .split{align-items:center}
 .shot{overflow:hidden;padding:8px}
@@ -276,6 +286,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .nav-links{display:none}
   #burger{display:grid}
+  .nav-tools{margin-left:auto}
   .nav-inner{padding-left:18px}
   .head-row{align-items:flex-start}
 }
@@ -288,7 +299,9 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   .sd-cta{flex-direction:column}
   .avatar{width:92px;height:92px}
   .blob{filter:blur(64px)}
-  .tabs{width:100%;justify-content:flex-start}
+  .tabs{width:100%}
+  .tab{flex:1;justify-content:center;padding:10px 8px}
+  .tab svg{display:none}
   .btn-submit{align-self:stretch}
 }
 @media (prefers-reduced-motion:reduce){
@@ -309,6 +322,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
     <a href="#hero" class="logo">Luca <span>Caputi</span></a>
     <ul class="nav-links">
       <li><a href="#about">Über mich</a></li>
+      <li><a href="#career">Werdegang</a></li>
       <li><a href="#platforms">Plattformen</a></li>
       <li><a href="#snapdock">SnapDock</a></li>
       <li><a href="#projects">Projekte</a></li>
@@ -328,6 +342,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 
 <div class="mobile-panel glass" id="mobile-panel">
   <a href="#about">Über mich</a>
+  <a href="#career">Werdegang</a>
   <a href="#platforms">Plattformen</a>
   <a href="#snapdock">SnapDock</a>
   <a href="#projects">Projekte</a>
@@ -339,16 +354,16 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   <div class="shell">
     <img src="img/profilbild.jpg" alt="Porträt von Luca Caputi" class="avatar" width="112" height="112">
     <div class="badge"><span class="dot"></span>Verfügbar ab August 2027</div>
-    <h1>Ich baue Apps für<br><em>Web, Android und iOS</em>.</h1>
-    <p class="hero-sub">Luca Caputi — in Ausbildung zum Applikationsentwickler bei der WISS in Zürich. Neugierig auf alles, was sich bauen lässt.</p>
+    <h1>Ich baue Apps für<br><em>Windows, Web und Mobile</em>.</h1>
+    <p class="hero-sub">Luca Caputi, Applikationsentwickler in Ausbildung und gelernter Montage-Elektriker EFZ. Neugierig auf alles, was sich bauen lässt.</p>
     <div class="hero-cta">
       <a href="#projects" class="btn btn-primary">Projekte ansehen</a>
       <a href="#contact" class="btn btn-ghost">Kontakt aufnehmen</a>
     </div>
     <div class="chips">
-      <span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Java</span>
-      <span class="chip">HTML &amp; CSS</span><span class="chip">SQL</span><span class="chip">Kotlin</span>
-      <span class="chip">Xcode</span><span class="chip">Git &amp; GitHub</span><span class="chip">Android Studio</span>
+      <span class="chip">C#</span><span class="chip">.NET 8 &amp; WPF</span><span class="chip">Python</span><span class="chip">Java</span>
+      <span class="chip">Kotlin</span><span class="chip">Swift</span><span class="chip">JavaScript</span><span class="chip">HTML &amp; CSS</span>
+      <span class="chip">SQL &amp; SQL Server</span><span class="chip">Odoo</span><span class="chip">Linux-Server</span><span class="chip">Git &amp; GitHub</span>
     </div>
   </div>
 </section>
@@ -368,10 +383,63 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
       </div>
     </div>
     <div class="card glass reveal">
-      <p>Ich bin momentan in der Ausbildung zum Applikationsentwickler. Die Schule absolviere ich in Zürich bei der WISS.</p>
+      <p>Nach acht Jahren als Montage-Elektriker EFZ habe ich in die Softwareentwicklung gewechselt. Die Ausbildung zum Informatiker EFZ Applikationsentwicklung mache ich als Berufsumsteiger bei der WISS in Zürich, mit Abschluss im Juli 2027. Seit August 2026 arbeite ich als Praktikant bei Holiday Home in Steinhausen.</p>
       <p>Während sich andere mit Spielzeug beschäftigt haben, habe ich alte Geräte auseinandergenommen und kleine Projekte ausgetüftelt. Diese Neugier war nie nur ein Hobby, sondern der Beginn einer Leidenschaft, die mich bis heute antreibt.</p>
       <p>Ein Meilenstein war der Bau meines ersten eigenen Computers: die Auswahl der Komponenten, das Zusammensetzen der Hardware und das Optimieren der Konfiguration haben mir gezeigt, wie viel strukturiertes Denken in der Technik steckt.</p>
-      <p>Meine Motivation kommt aus dem Drang, Neues zu lernen und Probleme kreativ zu lösen. Technik ist für mich kein Arbeitsfeld, sondern eine Welt, in der ich täglich entdecke, wie viel Potenzial in scheinbar einfachen Systemen steckt.</p>
+      <p>Meine Motivation kommt aus dem Drang, Neues zu lernen und Probleme kreativ zu lösen. Technik ist für mich kein Arbeitsfeld, sondern eine Welt, in der ich täglich entdecke, wie viel Potenzial in scheinbar einfachen Systemen steckt. In der Freizeit entwickle ich eigene Software und betreibe meinen eigenen Linux-Server.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WERDEGANG ============ -->
+<section id="career">
+  <div class="shell">
+    <div class="reveal" style="margin-bottom:34px">
+      <div class="eyebrow">Werdegang</div>
+      <h2 class="title">Vom Kabel zum Code.</h2>
+      <p class="lede">Aus der Elektrotechnik bringe ich selbstständiges Planen, sauberes Arbeiten und Verständnis für Netzwerke mit.</p>
+    </div>
+    <div class="split career">
+    <div class="card glass reveal">
+      <h3>Berufserfahrung</h3>
+      <div class="job">
+        <div class="job-when">Aug 2026 – Jul 2027</div>
+        <h4>Praktikant Applikationsentwicklung</h4>
+        <div class="job-where">Holiday Home · Steinhausen ZG</div>
+        <ul>
+          <li>Zwei Android-Apps (Kotlin) und zwei iOS-Apps (Swift) überarbeitet und modernisiert</li>
+          <li>Odoo-Add-ons in Python weiterentwickelt, Arbeit mit SQL Server</li>
+          <li>Linux-Server mit selbst gehostetem KI-Agenten eingerichtet und betrieben</li>
+          <li>Schulungen für Mitarbeitende erstellt und durchgeführt</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-when">Aug 2018 – Jul 2026</div>
+        <h4>Montage-Elektriker EFZ</h4>
+        <div class="job-where">Verschiedene Betriebe, zuletzt parallel zur Umschulung</div>
+        <ul>
+          <li>Elektro- und Netzwerkinstallationen (Kupfer und Glas) in Wohn- und Gewerbebauten</li>
+          <li>Arbeiten selbstständig geplant, ausgeführt und in Betrieb genommen</li>
+          <li>Teams von bis zu drei Personen koordiniert</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card glass reveal">
+      <h3>Ausbildung</h3>
+      <div class="job">
+        <div class="job-when">Aug 2025 – Jul 2027</div>
+        <h4>Informatiker EFZ Applikationsentwicklung</h4>
+        <div class="job-where">WISS Schulen für Wirtschaft Informatik Immobilien, Zürich · Berufsumsteiger</div>
+      </div>
+      <div class="job">
+        <div class="job-when">Aug 2014 – Jul 2018</div>
+        <h4>Montage-Elektriker EFZ</h4>
+        <div class="job-where">Elinag Elektroinstallationen, Neuenhof</div>
+      </div>
+      <h3 style="margin-top:36px">Sprachen</h3>
+      <div class="job"><h4>Deutsch</h4><div class="job-where">Muttersprache</div></div>
+      <div class="job"><h4>Englisch</h4><div class="job-where">B2 (Cambridge)</div></div>
+    </div>
     </div>
   </div>
 </section>
@@ -381,12 +449,16 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   <div class="shell">
     <div style="text-align:center;margin-bottom:34px" class="reveal">
       <div class="eyebrow">Plattformen</div>
-      <h2 class="title">Drei Welten, ein Handwerk.</h2>
-      <p class="lede" style="margin-inline:auto">Ich entwickle nicht nur fürs Web — mobile Entwicklung gehört genauso dazu.</p>
+      <h2 class="title">Vier Welten, ein Handwerk.</h2>
+      <p class="lede" style="margin-inline:auto">Vom Windows-Programm über die Website bis zur App auf dem Handy.</p>
     </div>
 
     <div class="tabs glass reveal" role="tablist" aria-label="Plattformen">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="pane-web" id="tab-web">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="pane-windows" id="tab-windows">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v9a2 2 0 01-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 01-2-2V6a2 2 0 012-2zm0 2v9h16V6H4z"/></svg>
+        Windows
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="pane-web" id="tab-web" tabindex="-1">
         <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 2c1.4 0 2.9 2.4 3.4 6H8.6C9.1 6.4 10.6 4 12 4zM4.3 11h3.2c.1-2.1.5-4 1.1-5.5A8 8 0 004.3 11zm0 2a8 8 0 004.3 5.5c-.6-1.5-1-3.4-1.1-5.5H4.3zm5.2 0h5c-.1 2-.5 3.7-1 4.9-.5 1.3-1.1 2.1-1.5 2.1s-1-.8-1.5-2.1c-.5-1.2-.9-2.9-1-4.9zm6.9 0h3.3a8 8 0 01-4.3 5.5c.5-1.5.9-3.4 1-5.5zm0-2c-.1-2.1-.5-4-1-5.5a8 8 0 014.3 5.5h-3.3z"/></svg>
         Web
       </button>
@@ -400,21 +472,27 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
       </button>
     </div>
 
-    <div class="pane glass active reveal" id="pane-web" role="tabpanel" aria-labelledby="tab-web">
+    <div class="pane glass active reveal" id="pane-windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3>Windows-Entwicklung</h3>
+      <p>Desktop-Programme mit C#, .NET 8 und WPF, ohne Drittanbieter-UI-Bibliotheken. Mein Dock SnapDock gibt es als Installer mit automatischen Updates und im Microsoft Store.</p>
+      <ul><li>C#</li><li>.NET 8</li><li>WPF</li><li>Win32</li><li>Microsoft Store</li></ul>
+    </div>
+
+    <div class="pane glass" id="pane-web" role="tabpanel" aria-labelledby="tab-web" hidden>
       <h3>Web-Entwicklung</h3>
-      <p>Statische Seiten und kleine Web-Apps von Grund auf: sauberes HTML, modernes CSS und JavaScript ohne unnötigen Ballast. Deployment über GitHub Pages, Versionierung mit Git.</p>
-      <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>Responsive Design</li><li>GitHub Pages</li><li>REST APIs</li></ul>
+      <p>Statische Seiten und kleine Web-Apps von Grund auf: sauberes HTML, modernes CSS und JavaScript ohne unnötigen Ballast. Veröffentlicht über GitHub Pages und Cloudflare, versioniert mit Git.</p>
+      <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>Responsive Design</li><li>GitHub Pages</li><li>Cloudflare</li><li>REST APIs</li></ul>
     </div>
 
     <div class="pane glass" id="pane-android" role="tabpanel" aria-labelledby="tab-android" hidden>
       <h3>Android-Entwicklung</h3>
-      <p>Erfahrung mit nativer Android-Entwicklung in Android Studio: Aufbau von Activities und Layouts, Umgang mit dem Lifecycle, Anbindung von APIs und das Ausrollen auf echte Geräte. Java bringe ich aus meinen Minecraft-Projekten mit.</p>
+      <p>Im Praktikum habe ich zwei bestehende Android-Apps in Kotlin aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Java bringe ich aus der Ausbildung und meinen Minecraft-Projekten mit.</p>
       <ul><li>Android Studio</li><li>Kotlin</li><li>Java</li><li>Material Design</li><li>Gradle</li></ul>
     </div>
 
     <div class="pane glass" id="pane-ios" role="tabpanel" aria-labelledby="tab-ios" hidden>
       <h3>iOS-Entwicklung</h3>
-      <p>Erste Apps mit Swift und SwiftUI in Xcode: deklarative Views, Navigation, State-Handling und die Human Interface Guidelines von Apple. Mich reizt besonders, wie stark Design und Technik auf iOS zusammenspielen.</p>
+      <p>Im Praktikum habe ich auch zwei iOS-Apps in Swift aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Mich reizt besonders, wie stark Design und Technik auf iOS zusammenspielen.</p>
       <ul><li>Swift</li><li>SwiftUI</li><li>Xcode</li><li>Human Interface Guidelines</li><li>TestFlight</li></ul>
     </div>
   </div>
@@ -460,12 +538,23 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 
       <!-- ===== PROJEKT ===== -->
       <article class="project glass reveal">
-        <div class="thumb"><img src="img/githubpages.jpg" alt="GitHub Pages Projekt" loading="lazy"></div>
+        <div class="thumb"><img src="img/rechnung.webp" alt="Browser-Tool Rechnung mit QR-Einzahlungsschein" loading="lazy"></div>
         <div class="p-body">
-          <div class="tags"><span class="tag">Markdown</span><span class="tag">GitHub</span></div>
-          <h3>GitHub Pages</h3>
-          <p>Im GitHub Blog-Page-Projekt gelernt, wie man eine statische Website mit React und GitHub Pages erstellt und veröffentlicht.</p>
-          <a href="https://exocorruption.github.io/skills-github-pages/" class="link" target="_blank" rel="noopener">Zum Projekt →</a>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">PDF</span><span class="tag">QR-Rechnung</span></div>
+          <h3>Rechnung</h3>
+          <p>Browser-Tool für Rechnungen mit Schweizer QR-Einzahlungsschein und PDF-Export. Läuft komplett lokal, nichts wird hochgeladen.</p>
+          <a href="https://snapcatsoftware.com/rechnung.html" class="link" target="_blank" rel="noopener">Zum Tool →</a>
+        </div>
+      </article>
+
+      <!-- ===== PROJEKT ===== -->
+      <article class="project glass reveal">
+        <div class="thumb"><img src="img/quittung.webp" alt="Browser-Tool Quittung als Kassenbon" loading="lazy"></div>
+        <div class="p-body">
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">PDF</span></div>
+          <h3>Quittung</h3>
+          <p>Browser-Tool für Quittungen im Kassenbon-Format, mit Rabatt, MWST und Rückgeld. Auch hier bleibt alles im Browser.</p>
+          <a href="https://snapcatsoftware.com/quittung.html" class="link" target="_blank" rel="noopener">Zum Tool →</a>
         </div>
       </article>
 
@@ -480,18 +569,8 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
         </div>
       </article>
 
-      <!-- ===== PROJEKT ===== -->
-      <!-- NEUES PROJEKT HINZUFÜGEN: Diesen <article>-Block kopieren, Bild, Tags,
+      <!-- NEUES PROJEKT HINZUFÜGEN: Einen <article>-Block kopieren, Bild, Tags,
            Titel, Text und Link ersetzen. Bilder gehören in den Ordner img/. -->
-      <article class="project glass reveal">
-        <div class="thumb"><div class="thumb-empty">Coming soon</div></div>
-        <div class="p-body">
-          <div class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span></div>
-          <h3>Nächstes Projekt</h3>
-          <p>Hier entsteht gerade etwas Neues — eine Android-App als nächster Schritt in der mobilen Entwicklung.</p>
-          <a href="https://github.com/eXoCorruption" class="link" target="_blank" rel="noopener">Bald verfügbar →</a>
-        </div>
-      </article>
 
     </div>
   </div>
