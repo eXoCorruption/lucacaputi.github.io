@@ -15,7 +15,9 @@ Diese Portfolio-Website stellt mich als angehenden Applikationsentwickler vor. S
 ## Inhalt
 
 - **Über mich** – Persönlicher Hintergrund, Motivation und Ausbildungsweg (WISS, Zürich)
+- **Werdegang** – Praktikum, Berufserfahrung, Ausbildung und Sprachen
 - **Projekte** – Ausgewählte Arbeiten mit Links zu GitHub
+- **Sprachen** – Deutsch und Englisch (Knopf im Menü, direkter Link mit `?lang=en`). Der englische Text steht in `index.html` als `data-en` direkt beim deutschen, bei Textänderungen beide anpassen
 - **Kontakt** – Direkter Kontakt per E-Mail, GitHub und LinkedIn
 
 ---
@@ -34,7 +36,8 @@ Diese Portfolio-Website stellt mich als angehenden Applikationsentwickler vor. S
 | Projekt | Beschreibung | Tags |
 |---|---|---|
 | **SnapDock** | Dock für Windows, eigener Abschnitt auf der Seite | C# · .NET 8 · WPF |
-| **GitHub Pages** | Statische Website mit React und GitHub Pages | Markdown · GitHub |
+| **Rechnung** | Browser-Tool für Rechnungen mit Schweizer QR-Einzahlungsschein | JavaScript · PDF |
+| **Quittung** | Browser-Tool für Quittungen im Kassenbon-Format | JavaScript · PDF |
 | **Minecraft Modifikation** | Mod mit neuen Sounds für Minecraft | Java · Minecraft |
 
 Alle Projekte: [github.com/eXoCorruption](https://github.com/eXoCorruption)
