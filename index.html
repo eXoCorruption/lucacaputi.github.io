@@ -224,6 +224,16 @@ html[data-theme="dark"] .project:hover{box-shadow:0 18px 44px rgba(0,0,0,.5)}
 .link{display:inline-flex;align-items:center;gap:7px;color:var(--accent);text-decoration:none;font-size:14px;font-weight:500;transition:gap .25s}
 .link:hover{gap:13px}
 
+/* ---------- SnapDock ---------- */
+#snapdock .split{align-items:center}
+.shot{overflow:hidden;padding:8px}
+.shot img{display:block;width:100%;height:auto;border-radius:var(--r-md)}
+.shot figcaption{padding:10px 12px 6px;font-size:13px;color:var(--text-dim)}
+.points{list-style:none;margin:22px 0 24px}
+.points li{padding:12px 0;border-top:1px solid var(--hairline);color:var(--text-dim);font-size:15px}
+.points strong{color:var(--text);font-weight:500}
+.sd-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
 /* ---------- Kontakt ---------- */
 #contact .split{align-items:stretch}
 .contact-side{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
@@ -275,6 +285,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   .grid{grid-template-columns:1fr}
   .hero-cta{flex-direction:column;align-items:stretch}
   .hero-cta .btn{width:100%}
+  .sd-cta{flex-direction:column}
   .avatar{width:92px;height:92px}
   .blob{filter:blur(64px)}
   .tabs{width:100%;justify-content:flex-start}
@@ -299,6 +310,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
     <ul class="nav-links">
       <li><a href="#about">Über mich</a></li>
       <li><a href="#platforms">Plattformen</a></li>
+      <li><a href="#snapdock">SnapDock</a></li>
       <li><a href="#projects">Projekte</a></li>
       <li><a href="#contact">Kontakt</a></li>
     </ul>
@@ -317,6 +329,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 <div class="mobile-panel glass" id="mobile-panel">
   <a href="#about">Über mich</a>
   <a href="#platforms">Plattformen</a>
+  <a href="#snapdock">SnapDock</a>
   <a href="#projects">Projekte</a>
   <a href="#contact">Kontakt</a>
 </div>
@@ -404,6 +417,31 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
       <p>Erste Apps mit Swift und SwiftUI in Xcode: deklarative Views, Navigation, State-Handling und die Human Interface Guidelines von Apple. Mich reizt besonders, wie stark Design und Technik auf iOS zusammenspielen.</p>
       <ul><li>Swift</li><li>SwiftUI</li><li>Xcode</li><li>Human Interface Guidelines</li><li>TestFlight</li></ul>
     </div>
+  </div>
+</section>
+
+<!-- ============ SNAPDOCK ============ -->
+<section id="snapdock">
+  <div class="shell split">
+    <div class="reveal">
+      <div class="eyebrow">Eigenes Produkt</div>
+      <h2 class="title">SnapDock, ein Dock für Windows.</h2>
+      <p class="lede">Mein grösstes eigenes Projekt, veröffentlicht unter meinem Label SnapCat Software. Kostenlos, ohne Konto und ohne Telemetrie.</p>
+      <ul class="points">
+        <li><strong>Reserviert seinen Platz.</strong> Maximierte Fenster enden genau am Dock, bei Vollbild-Spielen tritt es zur Seite.</li>
+        <li><strong>App-Ordner und Drag &amp; Drop.</strong> Programme, Ordner und Dateien einfach aufs Dock ziehen.</li>
+        <li><strong>Von der Idee bis zum Store.</strong> Konzept, Design, Code, Installer und automatische Updates. «SnapDock» ist als Schweizer Marke eingetragen.</li>
+      </ul>
+      <div class="tags"><span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">WPF</span><span class="tag">Win32</span></div>
+      <div class="sd-cta">
+        <a href="https://snapcatsoftware.com/snapdock.html" class="btn btn-primary" target="_blank" rel="noopener">SnapDock ansehen →</a>
+        <a href="https://apps.microsoft.com/detail/9P9SW8C89LWR" class="btn btn-ghost" target="_blank" rel="noopener">Im Microsoft Store</a>
+      </div>
+    </div>
+    <figure class="shot glass reveal">
+      <img src="img/snapdock-app-ordner.webp" alt="SnapDock am unteren Bildschirmrand mit geöffnetem App-Ordner" width="780" height="488" loading="lazy">
+      <figcaption>SnapDock unter Windows 11, mit geöffnetem App-Ordner</figcaption>
+    </figure>
   </div>
 </section>
 
