@@ -116,6 +116,7 @@ nav{position:fixed;top:14px;left:0;right:0;z-index:200;display:flex;justify-cont
 .icon-btn:hover{background:var(--accent-soft);border-color:transparent}
 .icon-btn:active{transform:scale(.93)}
 .icon-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lang-btn{font-family:var(--sans);font-size:12.5px;font-weight:600}
 #burger{display:none}
 html[data-theme="dark"] .sun{display:none}
 html[data-theme="light"] .moon{display:none}
@@ -180,7 +181,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .card p{color:var(--text-dim)}
 
 /* ---------- Stats ---------- */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
 .stat{padding:20px 16px;text-align:center;border-radius:var(--r-md)}
 .stat-n{font-size:30px;font-weight:600;letter-spacing:-.03em;color:var(--accent);line-height:1.1}
 .stat-l{font-size:11.5px;color:var(--text-faint);margin-top:5px;line-height:1.35}
@@ -283,7 +284,6 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 @media (max-width:900px){
   :root{--shell:min(1160px,100% - 2rem)}
   .split{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
   .nav-links{display:none}
   #burger{display:grid}
   .nav-tools{margin-left:auto}
@@ -321,19 +321,20 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   <div class="nav-inner">
     <a href="#hero" class="logo">Luca <span>Caputi</span></a>
     <ul class="nav-links">
-      <li><a href="#about">Über mich</a></li>
-      <li><a href="#career">Werdegang</a></li>
-      <li><a href="#platforms">Plattformen</a></li>
+      <li><a href="#about" data-en="About">Über mich</a></li>
+      <li><a href="#career" data-en="Background">Werdegang</a></li>
+      <li><a href="#platforms" data-en="Platforms">Plattformen</a></li>
       <li><a href="#snapdock">SnapDock</a></li>
-      <li><a href="#projects">Projekte</a></li>
-      <li><a href="#contact">Kontakt</a></li>
+      <li><a href="#projects" data-en="Projects">Projekte</a></li>
+      <li><a href="#contact" data-en="Contact">Kontakt</a></li>
     </ul>
     <div class="nav-tools">
-      <button class="icon-btn" id="theme-toggle" aria-label="Farbschema wechseln">
+      <button class="icon-btn lang-btn" id="lang-toggle" aria-label="Switch to English" lang="en">EN</button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Farbschema wechseln" data-en-aria-label="Switch colour scheme">
         <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
       </button>
-      <button class="icon-btn" id="burger" aria-label="Menü öffnen" aria-expanded="false">
+      <button class="icon-btn" id="burger" aria-label="Menü öffnen" data-en-aria-label="Open menu" aria-expanded="false">
         <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -341,29 +342,29 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 </nav>
 
 <div class="mobile-panel glass" id="mobile-panel">
-  <a href="#about">Über mich</a>
-  <a href="#career">Werdegang</a>
-  <a href="#platforms">Plattformen</a>
+  <a href="#about" data-en="About">Über mich</a>
+  <a href="#career" data-en="Background">Werdegang</a>
+  <a href="#platforms" data-en="Platforms">Plattformen</a>
   <a href="#snapdock">SnapDock</a>
-  <a href="#projects">Projekte</a>
-  <a href="#contact">Kontakt</a>
+  <a href="#projects" data-en="Projects">Projekte</a>
+  <a href="#contact" data-en="Contact">Kontakt</a>
 </div>
 
 <!-- ============ HERO ============ -->
 <section id="hero">
   <div class="shell">
-    <img src="img/profilbild.jpg" alt="Porträt von Luca Caputi" class="avatar" width="112" height="112">
-    <div class="badge"><span class="dot"></span>Verfügbar ab August 2027</div>
-    <h1>Ich baue Apps für<br><em>Windows, Web und Mobile</em>.</h1>
-    <p class="hero-sub">Luca Caputi, Applikationsentwickler in Ausbildung und gelernter Montage-Elektriker EFZ. Neugierig auf alles, was sich bauen lässt.</p>
+    <img src="img/profilbild.jpg" alt="Porträt von Luca Caputi" data-en-alt="Portrait of Luca Caputi" class="avatar" width="112" height="112">
+    <div class="badge" data-en="&lt;span class=&quot;dot&quot;&gt;&lt;/span&gt;Available from August 2027"><span class="dot"></span>Verfügbar ab August 2027</div>
+    <h1 data-en="I build apps for&lt;br&gt;&lt;em&gt;Windows, web and mobile&lt;/em&gt;.">Ich baue Apps für<br><em>Windows, Web und Mobile</em>.</h1>
+    <p class="hero-sub" data-en="Luca Caputi, application developer in training and qualified electrician. Curious about anything that can be built.">Luca Caputi, Applikationsentwickler in Ausbildung und gelernter Montage-Elektriker EFZ. Neugierig auf alles, was sich bauen lässt.</p>
     <div class="hero-cta">
-      <a href="#projects" class="btn btn-primary">Projekte ansehen</a>
-      <a href="#contact" class="btn btn-ghost">Kontakt aufnehmen</a>
+      <a href="#projects" class="btn btn-primary" data-en="View projects">Projekte ansehen</a>
+      <a href="#contact" class="btn btn-ghost" data-en="Get in touch">Kontakt aufnehmen</a>
     </div>
     <div class="chips">
       <span class="chip">C#</span><span class="chip">.NET 8 &amp; WPF</span><span class="chip">Python</span><span class="chip">Java</span>
       <span class="chip">Kotlin</span><span class="chip">Swift</span><span class="chip">JavaScript</span><span class="chip">HTML &amp; CSS</span>
-      <span class="chip">SQL &amp; SQL Server</span><span class="chip">Odoo</span><span class="chip">Linux-Server</span><span class="chip">Git &amp; GitHub</span>
+      <span class="chip">SQL &amp; SQL Server</span><span class="chip">Odoo</span><span class="chip" data-en="Linux server">Linux-Server</span><span class="chip">Git &amp; GitHub</span>
     </div>
   </div>
 </section>
@@ -372,21 +373,20 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 <section id="about">
   <div class="shell split">
     <div class="reveal">
-      <div class="eyebrow">Über mich</div>
-      <h2 class="title">Neugier, die nie<br>aufgehört hat.</h2>
-      <p class="lede">Schon als Kind wollte ich wissen, wie Dinge funktionieren. Heute ist daraus ein Beruf geworden.</p>
+      <div class="eyebrow" data-en="About">Über mich</div>
+      <h2 class="title" data-en="A curiosity that&lt;br&gt;never stopped.">Neugier, die nie<br>aufgehört hat.</h2>
+      <p class="lede" data-en="Even as a child I wanted to know how things work. Today it has become my profession.">Schon als Kind wollte ich wissen, wie Dinge funktionieren. Heute ist daraus ein Beruf geworden.</p>
       <div class="stats">
-        <div class="stat glass"><div class="stat-n">10</div><div class="stat-l">GitHub Kurse</div></div>
-        <div class="stat glass"><div class="stat-n">1 J</div><div class="stat-l">Erfahrung</div></div>
-        <div class="stat glass"><div class="stat-n">3</div><div class="stat-l">Kunden</div></div>
-        <div class="stat glass"><div class="stat-n">∞</div><div class="stat-l">Kaffee</div></div>
+        <div class="stat glass"><div class="stat-n">10</div><div class="stat-l" data-en="GitHub courses">GitHub Kurse</div></div>
+        <div class="stat glass"><div class="stat-n" data-en="2 yrs">2 J</div><div class="stat-l" data-en="Experience">Erfahrung</div></div>
+        <div class="stat glass"><div class="stat-n">∞</div><div class="stat-l" data-en="Coffee">Kaffee</div></div>
       </div>
     </div>
     <div class="card glass reveal">
-      <p>Nach acht Jahren als Montage-Elektriker EFZ habe ich in die Softwareentwicklung gewechselt. Die Ausbildung zum Informatiker EFZ Applikationsentwicklung mache ich als Berufsumsteiger bei der WISS in Zürich, mit Abschluss im Juli 2027. Seit August 2026 arbeite ich als Praktikant bei Holiday Home in Steinhausen.</p>
-      <p>Während sich andere mit Spielzeug beschäftigt haben, habe ich alte Geräte auseinandergenommen und kleine Projekte ausgetüftelt. Diese Neugier war nie nur ein Hobby, sondern der Beginn einer Leidenschaft, die mich bis heute antreibt.</p>
-      <p>Ein Meilenstein war der Bau meines ersten eigenen Computers: die Auswahl der Komponenten, das Zusammensetzen der Hardware und das Optimieren der Konfiguration haben mir gezeigt, wie viel strukturiertes Denken in der Technik steckt.</p>
-      <p>Meine Motivation kommt aus dem Drang, Neues zu lernen und Probleme kreativ zu lösen. Technik ist für mich kein Arbeitsfeld, sondern eine Welt, in der ich täglich entdecke, wie viel Potenzial in scheinbar einfachen Systemen steckt. In der Freizeit entwickle ich eigene Software und betreibe meinen eigenen Linux-Server.</p>
+      <p data-en="After eight years as a qualified electrician, I moved into software development. I am training as an application developer (Swiss Federal VET Diploma) at WISS in Zurich as a career changer and will graduate in July 2027. Since August 2026 I have been working as an intern at Holiday Home in Steinhausen.">Nach acht Jahren als Montage-Elektriker EFZ habe ich in die Softwareentwicklung gewechselt. Die Ausbildung zum Informatiker EFZ Applikationsentwicklung mache ich als Berufsumsteiger bei der WISS in Zürich, mit Abschluss im Juli 2027. Seit August 2026 arbeite ich als Praktikant bei Holiday Home in Steinhausen.</p>
+      <p data-en="While others played with toys, I took old devices apart and tinkered with small projects. That curiosity was never just a hobby. It was the start of a passion that still drives me today.">Während sich andere mit Spielzeug beschäftigt haben, habe ich alte Geräte auseinandergenommen und kleine Projekte ausgetüftelt. Diese Neugier war nie nur ein Hobby, sondern der Beginn einer Leidenschaft, die mich bis heute antreibt.</p>
+      <p data-en="Building my first computer was a milestone: choosing the components, assembling the hardware and tuning the configuration showed me how much structured thinking goes into technology.">Ein Meilenstein war der Bau meines ersten eigenen Computers: die Auswahl der Komponenten, das Zusammensetzen der Hardware und das Optimieren der Konfiguration haben mir gezeigt, wie viel strukturiertes Denken in der Technik steckt.</p>
+      <p data-en="My motivation comes from the drive to learn new things and solve problems creatively. To me, technology is not just a field of work but a world where I discover every day how much potential lies in seemingly simple systems. In my spare time I develop my own software and run my own Linux server.">Meine Motivation kommt aus dem Drang, Neues zu lernen und Probleme kreativ zu lösen. Technik ist für mich kein Arbeitsfeld, sondern eine Welt, in der ich täglich entdecke, wie viel Potenzial in scheinbar einfachen Systemen steckt. In der Freizeit entwickle ich eigene Software und betreibe meinen eigenen Linux-Server.</p>
     </div>
   </div>
 </section>
@@ -395,50 +395,50 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 <section id="career">
   <div class="shell">
     <div class="reveal" style="margin-bottom:34px">
-      <div class="eyebrow">Werdegang</div>
-      <h2 class="title">Vom Kabel zum Code.</h2>
-      <p class="lede">Aus der Elektrotechnik bringe ich selbstständiges Planen, sauberes Arbeiten und Verständnis für Netzwerke mit.</p>
+      <div class="eyebrow" data-en="Background">Werdegang</div>
+      <h2 class="title" data-en="From cables to code.">Vom Kabel zum Code.</h2>
+      <p class="lede" data-en="From my years as an electrician I bring independent planning, careful work and an understanding of networks.">Aus der Elektrotechnik bringe ich selbstständiges Planen, sauberes Arbeiten und Verständnis für Netzwerke mit.</p>
     </div>
     <div class="split career">
     <div class="card glass reveal">
-      <h3>Berufserfahrung</h3>
+      <h3 data-en="Work experience">Berufserfahrung</h3>
       <div class="job">
         <div class="job-when">Aug 2026 – Jul 2027</div>
-        <h4>Praktikant Applikationsentwicklung</h4>
+        <h4 data-en="Application Development Intern">Praktikant Applikationsentwicklung</h4>
         <div class="job-where">Holiday Home · Steinhausen ZG</div>
         <ul>
-          <li>Zwei Android-Apps (Kotlin) und zwei iOS-Apps (Swift) überarbeitet und modernisiert</li>
-          <li>Odoo-Add-ons in Python weiterentwickelt, Arbeit mit SQL Server</li>
-          <li>Linux-Server mit selbst gehostetem KI-Agenten eingerichtet und betrieben</li>
-          <li>Schulungen für Mitarbeitende erstellt und durchgeführt</li>
+          <li data-en="Reworked and modernised two Android apps (Kotlin) and two iOS apps (Swift)">Zwei Android-Apps (Kotlin) und zwei iOS-Apps (Swift) überarbeitet und modernisiert</li>
+          <li data-en="Extended Odoo add-ons in Python and worked with SQL Server">Odoo-Add-ons in Python weiterentwickelt, Arbeit mit SQL Server</li>
+          <li data-en="Set up and ran a Linux server with a self-hosted AI agent">Linux-Server mit selbst gehostetem KI-Agenten eingerichtet und betrieben</li>
+          <li data-en="Created and delivered staff training">Schulungen für Mitarbeitende erstellt und durchgeführt</li>
         </ul>
       </div>
       <div class="job">
         <div class="job-when">Aug 2018 – Jul 2026</div>
-        <h4>Montage-Elektriker EFZ</h4>
-        <div class="job-where">Verschiedene Betriebe, zuletzt parallel zur Umschulung</div>
+        <h4 data-en="Electrician, Swiss Federal VET Diploma (EFZ)">Montage-Elektriker EFZ</h4>
+        <div class="job-where" data-en="Various companies, most recently alongside my retraining">Verschiedene Betriebe, zuletzt parallel zur Umschulung</div>
         <ul>
-          <li>Elektro- und Netzwerkinstallationen (Kupfer und Glas) in Wohn- und Gewerbebauten</li>
-          <li>Arbeiten selbstständig geplant, ausgeführt und in Betrieb genommen</li>
-          <li>Teams von bis zu drei Personen koordiniert</li>
+          <li data-en="Electrical and network installations (copper and fibre) in residential and commercial buildings">Elektro- und Netzwerkinstallationen (Kupfer und Glas) in Wohn- und Gewerbebauten</li>
+          <li data-en="Independently planned, carried out and commissioned installations">Arbeiten selbstständig geplant, ausgeführt und in Betrieb genommen</li>
+          <li data-en="Coordinated teams of up to three people">Teams von bis zu drei Personen koordiniert</li>
         </ul>
       </div>
     </div>
     <div class="card glass reveal">
-      <h3>Ausbildung</h3>
+      <h3 data-en="Education">Ausbildung</h3>
       <div class="job">
         <div class="job-when">Aug 2025 – Jul 2027</div>
-        <h4>Informatiker EFZ Applikationsentwicklung</h4>
-        <div class="job-where">WISS Schulen für Wirtschaft Informatik Immobilien, Zürich · Berufsumsteiger</div>
+        <h4 data-en="Application Developer, Swiss Federal VET Diploma (EFZ)">Informatiker EFZ Applikationsentwicklung</h4>
+        <div class="job-where" data-en="WISS Schulen für Wirtschaft Informatik Immobilien, Zurich · career changer">WISS Schulen für Wirtschaft Informatik Immobilien, Zürich · Berufsumsteiger</div>
       </div>
       <div class="job">
         <div class="job-when">Aug 2014 – Jul 2018</div>
-        <h4>Montage-Elektriker EFZ</h4>
+        <h4 data-en="Electrician, Swiss Federal VET Diploma (EFZ)">Montage-Elektriker EFZ</h4>
         <div class="job-where">Elinag Elektroinstallationen, Neuenhof</div>
       </div>
-      <h3 style="margin-top:36px">Sprachen</h3>
-      <div class="job"><h4>Deutsch</h4><div class="job-where">Muttersprache</div></div>
-      <div class="job"><h4>Englisch</h4><div class="job-where">B2 (Cambridge)</div></div>
+      <h3 style="margin-top:36px" data-en="Languages">Sprachen</h3>
+      <div class="job"><h4 data-en="German">Deutsch</h4><div class="job-where" data-en="Native">Muttersprache</div></div>
+      <div class="job"><h4 data-en="English">Englisch</h4><div class="job-where">B2 (Cambridge)</div></div>
     </div>
     </div>
   </div>
@@ -448,12 +448,12 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 <section id="platforms">
   <div class="shell">
     <div style="text-align:center;margin-bottom:34px" class="reveal">
-      <div class="eyebrow">Plattformen</div>
-      <h2 class="title">Vier Welten, ein Handwerk.</h2>
-      <p class="lede" style="margin-inline:auto">Vom Windows-Programm über die Website bis zur App auf dem Handy.</p>
+      <div class="eyebrow" data-en="Platforms">Plattformen</div>
+      <h2 class="title" data-en="Four worlds, one craft.">Vier Welten, ein Handwerk.</h2>
+      <p class="lede" style="margin-inline:auto" data-en="From Windows programs to websites and apps on your phone.">Vom Windows-Programm über die Website bis zur App auf dem Handy.</p>
     </div>
 
-    <div class="tabs glass reveal" role="tablist" aria-label="Plattformen">
+    <div class="tabs glass reveal" role="tablist" aria-label="Plattformen" data-en-aria-label="Platforms">
       <button class="tab" role="tab" aria-selected="true" aria-controls="pane-windows" id="tab-windows">
         <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v9a2 2 0 01-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 01-2-2V6a2 2 0 012-2zm0 2v9h16V6H4z"/></svg>
         Windows
@@ -473,26 +473,26 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
     </div>
 
     <div class="pane glass active reveal" id="pane-windows" role="tabpanel" aria-labelledby="tab-windows">
-      <h3>Windows-Entwicklung</h3>
-      <p>Desktop-Programme mit C#, .NET 8 und WPF, ohne Drittanbieter-UI-Bibliotheken. Mein Dock SnapDock gibt es als Installer mit automatischen Updates und im Microsoft Store.</p>
+      <h3 data-en="Windows development">Windows-Entwicklung</h3>
+      <p data-en="Desktop programs with C#, .NET 8 and WPF, without third-party UI libraries. My dock, SnapDock, is available as an installer with automatic updates and in the Microsoft Store.">Desktop-Programme mit C#, .NET 8 und WPF, ohne Drittanbieter-UI-Bibliotheken. Mein Dock SnapDock gibt es als Installer mit automatischen Updates und im Microsoft Store.</p>
       <ul><li>C#</li><li>.NET 8</li><li>WPF</li><li>Win32</li><li>Microsoft Store</li></ul>
     </div>
 
     <div class="pane glass" id="pane-web" role="tabpanel" aria-labelledby="tab-web" hidden>
-      <h3>Web-Entwicklung</h3>
-      <p>Statische Seiten und kleine Web-Apps von Grund auf: sauberes HTML, modernes CSS und JavaScript ohne unnötigen Ballast. Veröffentlicht über GitHub Pages und Cloudflare, versioniert mit Git.</p>
+      <h3 data-en="Web development">Web-Entwicklung</h3>
+      <p data-en="Static sites and small web apps from the ground up: clean HTML, modern CSS and JavaScript without unnecessary ballast. Published through GitHub Pages and Cloudflare, versioned with Git.">Statische Seiten und kleine Web-Apps von Grund auf: sauberes HTML, modernes CSS und JavaScript ohne unnötigen Ballast. Veröffentlicht über GitHub Pages und Cloudflare, versioniert mit Git.</p>
       <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>Responsive Design</li><li>GitHub Pages</li><li>Cloudflare</li><li>REST APIs</li></ul>
     </div>
 
     <div class="pane glass" id="pane-android" role="tabpanel" aria-labelledby="tab-android" hidden>
-      <h3>Android-Entwicklung</h3>
-      <p>Im Praktikum habe ich zwei bestehende Android-Apps in Kotlin aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Java bringe ich aus der Ausbildung und meinen Minecraft-Projekten mit.</p>
+      <h3 data-en="Android development">Android-Entwicklung</h3>
+      <p data-en="During my internship I updated two existing Android apps in Kotlin, reworking the user interface and modernising outdated code. I know Java from my training and my Minecraft projects.">Im Praktikum habe ich zwei bestehende Android-Apps in Kotlin aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Java bringe ich aus der Ausbildung und meinen Minecraft-Projekten mit.</p>
       <ul><li>Android Studio</li><li>Kotlin</li><li>Java</li><li>Material Design</li><li>Gradle</li></ul>
     </div>
 
     <div class="pane glass" id="pane-ios" role="tabpanel" aria-labelledby="tab-ios" hidden>
-      <h3>iOS-Entwicklung</h3>
-      <p>Im Praktikum habe ich auch zwei iOS-Apps in Swift aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Mich reizt besonders, wie stark Design und Technik auf iOS zusammenspielen.</p>
+      <h3 data-en="iOS development">iOS-Entwicklung</h3>
+      <p data-en="During my internship I also updated two iOS apps in Swift, reworking the user interface and modernising outdated code. What appeals to me most is how closely design and technology work together on iOS.">Im Praktikum habe ich auch zwei iOS-Apps in Swift aktualisiert: Benutzeroberfläche überarbeitet und veralteten Code modernisiert. Mich reizt besonders, wie stark Design und Technik auf iOS zusammenspielen.</p>
       <ul><li>Swift</li><li>SwiftUI</li><li>Xcode</li><li>Human Interface Guidelines</li><li>TestFlight</li></ul>
     </div>
   </div>
@@ -502,23 +502,23 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 <section id="snapdock">
   <div class="shell split">
     <div class="reveal">
-      <div class="eyebrow">Eigenes Produkt</div>
-      <h2 class="title">SnapDock, ein Dock für Windows.</h2>
-      <p class="lede">Mein grösstes eigenes Projekt, veröffentlicht unter meinem Label SnapCat Software. Kostenlos, ohne Konto und ohne Telemetrie.</p>
+      <div class="eyebrow" data-en="My own product">Eigenes Produkt</div>
+      <h2 class="title" data-en="SnapDock, a dock for Windows.">SnapDock, ein Dock für Windows.</h2>
+      <p class="lede" data-en="My biggest personal project, released under my label SnapCat Software. Free, with no account and no telemetry.">Mein grösstes eigenes Projekt, veröffentlicht unter meinem Label SnapCat Software. Kostenlos, ohne Konto und ohne Telemetrie.</p>
       <ul class="points">
-        <li><strong>Reserviert seinen Platz.</strong> Maximierte Fenster enden genau am Dock, bei Vollbild-Spielen tritt es zur Seite.</li>
-        <li><strong>App-Ordner und Drag &amp; Drop.</strong> Programme, Ordner und Dateien einfach aufs Dock ziehen.</li>
-        <li><strong>Von der Idee bis zum Store.</strong> Konzept, Design, Code, Installer und automatische Updates. «SnapDock» ist als Schweizer Marke eingetragen.</li>
+        <li data-en="&lt;strong&gt;Reserves its space.&lt;/strong&gt; Maximised windows end exactly at the dock, and it steps aside for full-screen games."><strong>Reserviert seinen Platz.</strong> Maximierte Fenster enden genau am Dock, bei Vollbild-Spielen tritt es zur Seite.</li>
+        <li data-en="&lt;strong&gt;App folders and drag &amp;amp; drop.&lt;/strong&gt; Simply drag programs, folders and files onto the dock."><strong>App-Ordner und Drag &amp; Drop.</strong> Programme, Ordner und Dateien einfach aufs Dock ziehen.</li>
+        <li data-en="&lt;strong&gt;From idea to store.&lt;/strong&gt; Concept, design, code, installer and automatic updates. “SnapDock” is a registered Swiss trademark."><strong>Von der Idee bis zum Store.</strong> Konzept, Design, Code, Installer und automatische Updates. «SnapDock» ist als Schweizer Marke eingetragen.</li>
       </ul>
       <div class="tags"><span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">WPF</span><span class="tag">Win32</span></div>
       <div class="sd-cta">
-        <a href="https://snapcatsoftware.com/snapdock.html" class="btn btn-primary" target="_blank" rel="noopener">SnapDock ansehen →</a>
-        <a href="https://apps.microsoft.com/detail/9P9SW8C89LWR" class="btn btn-ghost" target="_blank" rel="noopener">Im Microsoft Store</a>
+        <a href="https://snapcatsoftware.com/snapdock.html" data-en-href="https://snapcatsoftware.com/en/snapdock.html" class="btn btn-primary" target="_blank" rel="noopener" data-en="View SnapDock →">SnapDock ansehen →</a>
+        <a href="https://apps.microsoft.com/detail/9P9SW8C89LWR" class="btn btn-ghost" target="_blank" rel="noopener" data-en="In the Microsoft Store">Im Microsoft Store</a>
       </div>
     </div>
     <figure class="shot glass reveal">
-      <img src="img/snapdock-app-ordner.webp" alt="SnapDock am unteren Bildschirmrand mit geöffnetem App-Ordner" width="780" height="488" loading="lazy">
-      <figcaption>SnapDock unter Windows 11, mit geöffnetem App-Ordner</figcaption>
+      <img src="img/snapdock-app-ordner.webp" alt="SnapDock am unteren Bildschirmrand mit geöffnetem App-Ordner" data-en-alt="SnapDock at the bottom of the screen with an open app folder" width="780" height="488" loading="lazy">
+      <figcaption data-en="SnapDock on Windows 11 with an open app folder">SnapDock unter Windows 11, mit geöffnetem App-Ordner</figcaption>
     </figure>
   </div>
 </section>
@@ -528,44 +528,44 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   <div class="shell">
     <div class="head-row reveal">
       <div>
-        <div class="eyebrow">Projekte</div>
-        <h2 class="title">Ausgewählte Arbeiten.</h2>
+        <div class="eyebrow" data-en="Projects">Projekte</div>
+        <h2 class="title" data-en="Selected work.">Ausgewählte Arbeiten.</h2>
       </div>
-      <a href="https://github.com/eXoCorruption" class="btn btn-ghost" target="_blank" rel="noopener">Alle auf GitHub →</a>
+      <a href="https://github.com/eXoCorruption" class="btn btn-ghost" target="_blank" rel="noopener" data-en="All on GitHub →">Alle auf GitHub →</a>
     </div>
 
     <div class="grid">
 
       <!-- ===== PROJEKT ===== -->
       <article class="project glass reveal">
-        <div class="thumb"><img src="img/rechnung.webp" alt="Browser-Tool Rechnung mit QR-Einzahlungsschein" loading="lazy"></div>
+        <div class="thumb"><img src="img/rechnung.webp" alt="Browser-Tool Rechnung mit QR-Einzahlungsschein" data-en-alt="Browser tool: invoice with QR payment slip" loading="lazy"></div>
         <div class="p-body">
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">PDF</span><span class="tag">QR-Rechnung</span></div>
-          <h3>Rechnung</h3>
-          <p>Browser-Tool für Rechnungen mit Schweizer QR-Einzahlungsschein und PDF-Export. Läuft komplett lokal, nichts wird hochgeladen.</p>
-          <a href="https://snapcatsoftware.com/rechnung.html" class="link" target="_blank" rel="noopener">Zum Tool →</a>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">PDF</span><span class="tag" data-en="QR-bill">QR-Rechnung</span></div>
+          <h3 data-en="Invoice">Rechnung</h3>
+          <p data-en="Browser tool for invoices with a Swiss QR payment slip and PDF export. Runs entirely locally, nothing is uploaded.">Browser-Tool für Rechnungen mit Schweizer QR-Einzahlungsschein und PDF-Export. Läuft komplett lokal, nichts wird hochgeladen.</p>
+          <a href="https://snapcatsoftware.com/rechnung.html" data-en-href="https://snapcatsoftware.com/en/rechnung.html" class="link" target="_blank" rel="noopener" data-en="Open the tool →">Zum Tool →</a>
         </div>
       </article>
 
       <!-- ===== PROJEKT ===== -->
       <article class="project glass reveal">
-        <div class="thumb"><img src="img/quittung.webp" alt="Browser-Tool Quittung als Kassenbon" loading="lazy"></div>
+        <div class="thumb"><img src="img/quittung.webp" alt="Browser-Tool Quittung als Kassenbon" data-en-alt="Browser tool: till-style receipt" loading="lazy"></div>
         <div class="p-body">
           <div class="tags"><span class="tag">JavaScript</span><span class="tag">PDF</span></div>
-          <h3>Quittung</h3>
-          <p>Browser-Tool für Quittungen im Kassenbon-Format, mit Rabatt, MWST und Rückgeld. Auch hier bleibt alles im Browser.</p>
-          <a href="https://snapcatsoftware.com/quittung.html" class="link" target="_blank" rel="noopener">Zum Tool →</a>
+          <h3 data-en="Receipt">Quittung</h3>
+          <p data-en="Browser tool for till-style receipts with discounts, VAT and change. Here too, everything stays in your browser.">Browser-Tool für Quittungen im Kassenbon-Format, mit Rabatt, MWST und Rückgeld. Auch hier bleibt alles im Browser.</p>
+          <a href="https://snapcatsoftware.com/quittung.html" data-en-href="https://snapcatsoftware.com/en/quittung.html" class="link" target="_blank" rel="noopener" data-en="Open the tool →">Zum Tool →</a>
         </div>
       </article>
 
       <!-- ===== PROJEKT ===== -->
       <article class="project glass reveal">
-        <div class="thumb"><img src="img/minecraft_mod.jpg" alt="Minecraft Modifikation" loading="lazy"></div>
+        <div class="thumb"><img src="img/minecraft_mod.jpg" alt="Minecraft Modifikation" data-en-alt="Minecraft mod" loading="lazy"></div>
         <div class="p-body">
           <div class="tags"><span class="tag">Java</span><span class="tag">Minecraft</span></div>
-          <h3>Minecraft Modifikation</h3>
-          <p>Eine Mod, die Minecraft um neue Umgebungs-Sounds erweitert. Aktuell in Entwicklung.</p>
-          <a href="https://github.com/eXoCorruption/minecraft-atmos" class="link" target="_blank" rel="noopener">Zum Projekt →</a>
+          <h3 data-en="Minecraft mod">Minecraft Modifikation</h3>
+          <p data-en="A mod that adds new ambient sounds to Minecraft. Currently in development.">Eine Mod, die Minecraft um neue Umgebungs-Sounds erweitert. Aktuell in Entwicklung.</p>
+          <a href="https://github.com/eXoCorruption/minecraft-atmos" class="link" target="_blank" rel="noopener" data-en="View project →">Zum Projekt →</a>
         </div>
       </article>
 
@@ -581,15 +581,15 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   <div class="shell split">
     <div class="contact-side reveal">
       <div>
-        <div class="eyebrow">Kontakt</div>
-        <h2 class="title">Lass uns zusammen&shy;arbeiten.</h2>
-        <p class="lede">Sehen Sie mich als Teil Ihres Teams? Schreiben Sie mir — ich melde mich zurück.</p>
+        <div class="eyebrow" data-en="Contact">Kontakt</div>
+        <h2 class="title" data-en="Let’s work together.">Lass uns zusammen&shy;arbeiten.</h2>
+        <p class="lede" data-en="Do you see me as part of your team? Write to me and I’ll get back to you.">Sehen Sie mich als Teil Ihres Teams? Schreiben Sie mir — ich melde mich zurück.</p>
       </div>
       <div class="loc glass">
         <svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
         <div>
-          <div class="loc-l">Standort</div>
-          <div class="loc-v">Wettingen, Schweiz</div>
+          <div class="loc-l" data-en="Location">Standort</div>
+          <div class="loc-v" data-en="Wettingen, Switzerland">Wettingen, Schweiz</div>
         </div>
       </div>
     </div>
@@ -598,21 +598,21 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
       <form action="https://formspree.io/f/xqedyeqz" method="POST">
         <div>
           <label for="f-name">Name</label>
-          <input id="f-name" type="text" name="name" placeholder="Ihr Name" required>
+          <input id="f-name" type="text" name="name" placeholder="Ihr Name" data-en-placeholder="Your name" required>
         </div>
         <div>
-          <label for="f-mail">E-Mail</label>
-          <input id="f-mail" type="email" name="email" placeholder="ihre@mail.ch" required>
+          <label for="f-mail" data-en="Email">E-Mail</label>
+          <input id="f-mail" type="email" name="email" placeholder="ihre@mail.ch" data-en-placeholder="you@example.com" required>
         </div>
         <div>
-          <label for="f-subj">Betreff</label>
-          <input id="f-subj" type="text" name="betreff" placeholder="Worum geht es?">
+          <label for="f-subj" data-en="Subject">Betreff</label>
+          <input id="f-subj" type="text" name="betreff" placeholder="Worum geht es?" data-en-placeholder="What is it about?">
         </div>
         <div>
-          <label for="f-msg">Nachricht</label>
-          <textarea id="f-msg" name="nachricht" placeholder="Ihre Nachricht …" required></textarea>
+          <label for="f-msg" data-en="Message">Nachricht</label>
+          <textarea id="f-msg" name="nachricht" placeholder="Ihre Nachricht …" data-en-placeholder="Your message …" required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary btn-submit">Nachricht senden →</button>
+        <button type="submit" class="btn btn-primary btn-submit" data-en="Send message →">Nachricht senden →</button>
       </form>
     </div>
   </div>
@@ -620,7 +620,7 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
 
 <footer>
   <div class="shell foot">
-    <p>© <span id="year">2026</span> Luca Caputi — gebaut mit ♥ und GitHub Pages</p>
+    <p data-en="© &lt;span id=&quot;year&quot;&gt;2026&lt;/span&gt; Luca Caputi — built with ♥ and GitHub Pages">© <span id="year">2026</span> Luca Caputi — gebaut mit ♥ und GitHub Pages</p>
     <div class="foot-links">
       <a href="https://github.com/eXoCorruption" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/luca-caputi-7b1259380" target="_blank" rel="noopener">LinkedIn</a>
@@ -642,6 +642,42 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
     var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
     root.setAttribute('data-theme',next);
     try{localStorage.setItem('theme',next)}catch(e){}
+  });
+
+  /* Sprache: Deutsch steht im HTML, Englisch in den data-en-Attributen daneben.
+     Wahl: ?lang=en|de in der Adresse, sonst gespeichert, sonst Deutsch. */
+  var ATTRS=['placeholder','alt','aria-label','href'],META={
+    title:'Luca Caputi – Application Developer',
+    desc:'Luca Caputi – application developer in training from Wettingen, Switzerland. Windows, web, Android and iOS.'};
+  var metaDesc=document.querySelector('meta[name="description"]'),
+      deMeta={title:document.title,desc:metaDesc.content},
+      langBtn=document.getElementById('lang-toggle'),items=[];
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var de=el.innerHTML,en=el.getAttribute('data-en');
+    items.push(function(isEn){el.innerHTML=isEn?en:de});
+  });
+  ATTRS.forEach(function(a){
+    document.querySelectorAll('[data-en-'+a+']').forEach(function(el){
+      var de=el.getAttribute(a),en=el.getAttribute('data-en-'+a);
+      items.push(function(isEn){el.setAttribute(a,isEn?en:de)});
+    });
+  });
+  function setLang(lang){
+    var isEn=lang==='en',m=isEn?META:deMeta;
+    items.forEach(function(f){f(isEn)});
+    root.lang=lang;document.title=m.title;metaDesc.content=m.desc;
+    langBtn.textContent=isEn?'DE':'EN';langBtn.lang=isEn?'de':'en';
+    langBtn.setAttribute('aria-label',isEn?'Auf Deutsch wechseln':'Switch to English');
+    document.getElementById('year').textContent=new Date().getFullYear();
+  }
+  var lang=(/[?&]lang=(en|de)\b/.exec(location.search)||[])[1];
+  if(!lang){try{lang=localStorage.getItem('lang')}catch(e){}}
+  setLang(lang==='en'?'en':'de');
+  langBtn.addEventListener('click',function(){
+    var next=root.lang==='en'?'de':'en';
+    setLang(next);
+    try{localStorage.setItem('lang',next)}catch(e){}
+    if(/[?&]lang=/.test(location.search))history.replaceState(null,'',location.pathname+location.hash);
   });
 
   /* Mobile-Menü */
@@ -687,7 +723,6 @@ footer{padding:36px 0 44px;border-top:1px solid var(--hairline);margin-top:40px}
   },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 
-  document.getElementById('year').textContent=new Date().getFullYear();
 })();
 </script>
 </body>

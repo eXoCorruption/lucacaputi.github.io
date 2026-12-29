@@ -17,6 +17,7 @@ Diese Portfolio-Website stellt mich als angehenden Applikationsentwickler vor. S
 - **Über mich** – Persönlicher Hintergrund, Motivation und Ausbildungsweg (WISS, Zürich)
 - **Werdegang** – Praktikum, Berufserfahrung, Ausbildung und Sprachen
 - **Projekte** – Ausgewählte Arbeiten mit Links zu GitHub
+- **Sprachen** – Deutsch und Englisch (Knopf im Menü, direkter Link mit `?lang=en`). Der englische Text steht in `index.html` als `data-en` direkt beim deutschen, bei Textänderungen beide anpassen
 - **Kontakt** – Direkter Kontakt per E-Mail, GitHub und LinkedIn
 
 ---
