@@ -33,6 +33,7 @@ Diese Portfolio-Website stellt mich als angehenden Applikationsentwickler vor. S
 
 | Projekt | Beschreibung | Tags |
 |---|---|---|
+| **SnapDock** | Dock für Windows, eigener Abschnitt auf der Seite | C# · .NET 8 · WPF |
 | **GitHub Pages** | Statische Website mit React und GitHub Pages | Markdown · GitHub |
 | **Minecraft Modifikation** | Mod mit neuen Sounds für Minecraft | Java · Minecraft |
 
